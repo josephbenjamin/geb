@@ -172,3 +172,14 @@ def factorial(N):
         OUTPUT = OUTPUT * (CELL_ZERO)
     
     return OUTPUT
+
+def pi_digit(N):
+    """
+    Computes the N-th digit of pi using only addition, multiplication,
+    equality, comparison, and previously defined functions.
+
+    Args:
+        N (int): The position of the digit of pi to compute.
+    """
+    # THIS IS HARD
+    pass
