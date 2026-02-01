@@ -1,0 +1,8 @@
+[project]
+name = "geb"
+version = "0.1.0"
+description = "Explorations of concepts from Gödel, Escher, Bach by Douglas Hofstadter"
+authors = [{name = "joho"}]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
